@@ -1,1 +1,5 @@
-Welcome to the cookie_butler wiki!
+This CookieClicker extension has two main tasks:
+1. Automatically click all the golden cookies in the screen (Golden/Wrath cookes and Reindeers)
+2. Always allow one free wrinkler spot for new wrikdlers by keeping their number to Game.getWrinklersMax-1. Pops normal winklers and allows shiny ones to remain alive.
+
+This extension works with CookieClicker 2.022 and has been developed on Firefox. 
